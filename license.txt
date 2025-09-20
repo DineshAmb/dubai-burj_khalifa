@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dubai-Burj khalifa
+* source:	https://sketchfab.com/3d-models/dubai-burj-khalifa-b6dd1d0ba1984bfeb7d275a33ccd7007
+* author:	Arz3D (https://sketchfab.com/awt)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dubai-Burj khalifa" (https://sketchfab.com/3d-models/dubai-burj-khalifa-b6dd1d0ba1984bfeb7d275a33ccd7007) by Arz3D (https://sketchfab.com/awt) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
